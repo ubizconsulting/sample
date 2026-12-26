@@ -1,0 +1,7 @@
+<properties>
+  <property id="RelayUrl" type="string">https://relay.example.com</property>
+  <property id="WatchToken" type="string"></property>
+  <property id="Preset1" type="string">오늘 일정 요약해 줘</property>
+  <property id="Preset2" type="string">중요한 메시지 알려 줘</property>
+  <property id="Preset3" type="string">오늘 운동 추천해 줘</property>
+</properties>

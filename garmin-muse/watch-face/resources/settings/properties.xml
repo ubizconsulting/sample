@@ -1,0 +1,4 @@
+<properties>
+  <property id="RelayUrl" type="string">https://relay.example.com</property>
+  <property id="WatchToken" type="string"></property>
+</properties>

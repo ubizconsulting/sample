@@ -1,0 +1,8 @@
+<settings>
+  <setting propertyKey="@Properties.RelayUrl" title="@Strings.RelayUrlTitle">
+    <settingConfig type="alphaNumeric"/>
+  </setting>
+  <setting propertyKey="@Properties.WatchToken" title="@Strings.WatchTokenTitle">
+    <settingConfig type="password"/>
+  </setting>
+</settings>

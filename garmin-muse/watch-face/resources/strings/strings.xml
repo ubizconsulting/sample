@@ -1,0 +1,5 @@
+<strings>
+  <string id="AppName">Muse Face</string>
+  <string id="RelayUrlTitle">중계 서버 주소 (https://...)</string>
+  <string id="WatchTokenTitle">WATCH_TOKEN</string>
+</strings>

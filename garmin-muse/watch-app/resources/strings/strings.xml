@@ -1,0 +1,8 @@
+<strings>
+  <string id="AppName">Muse Relay</string>
+  <string id="RelayUrlTitle">중계 서버 주소 (https://...)</string>
+  <string id="WatchTokenTitle">WATCH_TOKEN</string>
+  <string id="Preset1Title">질문 1</string>
+  <string id="Preset2Title">질문 2</string>
+  <string id="Preset3Title">질문 3</string>
+</strings>

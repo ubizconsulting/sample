@@ -1,0 +1,17 @@
+<settings>
+  <setting propertyKey="@Properties.RelayUrl" title="@Strings.RelayUrlTitle">
+    <settingConfig type="alphaNumeric"/>
+  </setting>
+  <setting propertyKey="@Properties.WatchToken" title="@Strings.WatchTokenTitle">
+    <settingConfig type="password"/>
+  </setting>
+  <setting propertyKey="@Properties.Preset1" title="@Strings.Preset1Title">
+    <settingConfig type="alphaNumeric"/>
+  </setting>
+  <setting propertyKey="@Properties.Preset2" title="@Strings.Preset2Title">
+    <settingConfig type="alphaNumeric"/>
+  </setting>
+  <setting propertyKey="@Properties.Preset3" title="@Strings.Preset3Title">
+    <settingConfig type="alphaNumeric"/>
+  </setting>
+</settings>
