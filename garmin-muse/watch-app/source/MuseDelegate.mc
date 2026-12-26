@@ -27,6 +27,10 @@ class MuseDelegate extends WatchUi.BehaviorDelegate {
     function onMenu() as Boolean {
         return onSelect();
     }
+
+    function onBack() as Boolean {
+        return _view.dismissResult();
+    }
 }
 
 class PromptMenuDelegate extends WatchUi.Menu2InputDelegate {
